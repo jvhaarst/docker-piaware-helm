@@ -2,8 +2,8 @@ apiVersion: v2
 name: piaware
 description: A Helm chart for deploying PiAware - FlightAware ADS-B feeder
 type: application
-version: 0.1.9
-appVersion: "build-683"
+version: 0.1.10
+appVersion: "build-684"
 keywords:
   - piaware
   - flightaware
